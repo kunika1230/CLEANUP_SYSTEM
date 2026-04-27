@@ -1,0 +1,201 @@
+# 📄 PROJECT REPORT
+
+## Infrastructure Automation & Monitoring System
+
+---
+
+## 1. 📌 Introduction
+
+Modern computing systems continuously generate temporary, log, and cache files. Over time, these files accumulate and consume storage, impacting performance and system stability. Manual cleanup is inefficient and error-prone.
+
+This project presents an **automation-based solution** to:
+
+* Perform file cleanup
+* Monitor system health
+* Generate reports
+* Reduce manual operational effort
+
+---
+
+## 2. 🎯 Objective
+
+The main objectives of this project are:
+
+* Automate routine file cleanup tasks
+* Monitor disk usage and folder size
+* Provide real-time system insights
+* Ensure safe and controlled file handling
+
+---
+
+## 3. 🧠 System Overview
+
+The system is divided into three main modules:
+
+1. **Cleanup Module** – Handles file automation
+2. **Health Monitoring Module** – Tracks system performance
+3. **Reporting Module** – Generates summary output
+
+These modules work together to create an **end-to-end automation system**.
+
+---
+
+## 4. ⚙️ Technologies Used
+
+### 🐍 Python
+
+Python is used as the core programming language due to its simplicity and strong support for automation and scripting tasks.
+
+---
+
+### 📂 os Module
+
+Used for interacting with the file system:
+
+* Reading directories
+* Accessing file paths
+* Identifying files
+
+---
+
+### 📦 shutil Module
+
+Used for file operations:
+
+* Moving files to backup
+* Handling file system tasks safely
+
+---
+
+### 📊 json Module
+
+Used for configuration management:
+
+* Stores rules like file types and folder paths
+* Makes the system flexible and reusable
+
+---
+
+### 🧾 logging Module
+
+Used to record system activities:
+
+* Tracks file movements
+* Logs errors and execution details
+* Provides audit trail
+
+---
+
+### 🖥️ Disk Usage Monitoring
+
+Using `shutil.disk_usage()` to:
+
+* Monitor storage utilization
+* Detect high disk usage
+
+---
+
+## 5. 🔐 Security & Safety Mechanisms
+
+### 🛡️ Backup Instead of Deletion
+
+Files are not permanently deleted. They are moved to a backup folder to prevent data loss.
+
+---
+
+### ♻️ Restore Capability
+
+Files in backup can be restored if needed, ensuring recoverability.
+
+---
+
+### ⚙️ Config-Based Control
+
+All rules are defined in a configuration file, reducing risk of accidental operations.
+
+---
+
+### 🔒 File Type Restrictions
+
+Only selected file types (e.g., `.log`, `.txt`) are processed, preventing deletion of critical files.
+
+---
+
+### 🧾 Logging for Audit
+
+All actions are recorded, enabling traceability and debugging.
+
+---
+
+### ⚠️ Threshold-Based Alerts
+
+System generates warnings when disk usage crosses defined limits.
+
+---
+
+### 🧪 Dry Run Mode
+
+Allows testing without making actual changes, ensuring safe execution.
+
+---
+
+## 6. 🔄 Workflow
+
+1. Read configuration file
+2. Scan target directory
+3. Filter files based on conditions
+4. Move files to backup
+5. Perform system health check
+6. Generate summary report
+
+---
+
+## 7. 📊 Sample Output
+
+```
+=== Disk Usage ===
+Total: 265 GB
+Used: 208 GB
+Free: 57 GB
+Usage: 78.43%
+
+=== Folder Size ===
+Folder: test_folder
+Size: 0.00 MB
+
+=== AUTOMATION REPORT ===
+Files Processed: 2
+Files Moved: 2
+Disk Usage: 78.43%
+Folder Size: 0.00 MB
+Status: WARNING
+```
+
+---
+
+## 8. 🚀 Advantages
+
+* Reduces manual effort
+* Improves system performance
+* Prevents storage overflow
+* Ensures safe file handling
+* Easily configurable and scalable
+
+---
+
+## 9. 🔮 Future Enhancements
+
+* Email notifications for alerts
+* Cloud integration (AWS/Azure)
+* REST API-based reporting
+* GUI interface for user interaction
+
+---
+
+## 10. 🎯 Conclusion
+
+This project demonstrates how automation can be effectively applied to infrastructure operations. By combining file management, monitoring, and reporting, the system reduces manual effort and improves reliability.
+
+It aligns with real-world automation practices and is suitable for roles involving scripting, DevOps, and system operations.
+
+---
